@@ -1,0 +1,4 @@
+arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:55Z
+ID          Installed Latest Name
+esp32:esp32 2.0.17    3.3.12 esp32
+

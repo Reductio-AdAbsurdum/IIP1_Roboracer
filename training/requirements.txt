@@ -1,0 +1,9 @@
+# MacBook (Apple Silicon): pip install -r requirements.txt
+torch
+torchvision
+onnx
+onnxscript
+onnxruntime
+numpy
+opencv-python
+matplotlib

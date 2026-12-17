@@ -1,0 +1,13 @@
+/dev/serial/by-path/:
+total 0
+lrwxrwxrwx 1 root root 13 Nov 26 14:09 platform-xhci-hcd.1-usb-0:1:1.0-port0 -> ../../ttyUSB0
+lrwxrwxrwx 1 root root 13 Nov 26 14:09 platform-xhci-hcd.1-usb-0:2:1.0-port0 -> ../../ttyUSB1
+lrwxrwxrwx 1 root root 13 Nov 26 14:09 platform-xhci-hcd.1-usbv2-0:1:1.0-port0 -> ../../ttyUSB0
+lrwxrwxrwx 1 root root 13 Nov 26 14:09 platform-xhci-hcd.1-usbv2-0:2:1.0-port0 -> ../../ttyUSB1
+
+/dev/v4l/by-id/:
+total 0
+lrwxrwxrwx 1 root root 12 Nov 26 14:09 usb-046d_Logitech_StreamCam_4F210335-video-index0 -> ../../video0
+lrwxrwxrwx 1 root root 12 Nov 26 14:09 usb-046d_Logitech_StreamCam_4F210335-video-index1 -> ../../video1
+usb_max_current_enable=1
+throttled=0x0

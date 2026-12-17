@@ -1,0 +1,54 @@
+{
+  "preprocess_version": 1,
+  "base_size": [
+    160,
+    120
+  ],
+  "roi_top": 0.25,
+  "input_size": [
+    160,
+    90
+  ],
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "color": "RGB",
+  "arch": "mobilenet",
+  "pretrained": true,
+  "outputs": [
+    "steer",
+    "curve_ahead"
+  ],
+  "target": "hand",
+  "steer_lead": 0.15,
+  "val_mae": {
+    "offset": 0.17350134253501892,
+    "curve": 0.1245449110865593
+  },
+  "baseline_mae": {
+    "offset": 0.3598266478713823,
+    "curve": 0.13731246852385373
+  },
+  "train_drives": [
+    "drive_20261214_105652",
+    "drive_20261214_110619"
+  ],
+  "val_drives": [
+    "drive_20261214_110619"
+  ],
+  "n_train": 15267,
+  "n_val": 1661,
+  "epochs": 20,
+  "best_epoch": 2,
+  "init_from": "/Users/janis/roboracer-ml/runs/20261211_151117",
+  "lr": 0.0003,
+  "created": "2026-12-14 11:25",
+  "torch": "2.15.0"
+}

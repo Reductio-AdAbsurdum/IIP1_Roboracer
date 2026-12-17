@@ -1,0 +1,52 @@
+{
+  "preprocess_version": 1,
+  "base_size": [
+    160,
+    120
+  ],
+  "roi_top": 0.25,
+  "input_size": [
+    160,
+    90
+  ],
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "color": "RGB",
+  "arch": "mobilenet",
+  "pretrained": true,
+  "outputs": [
+    "steer",
+    "curve_ahead"
+  ],
+  "target": "mix",
+  "steer_lead": 0.15,
+  "val_mae": {
+    "offset": 0.11796814203262329,
+    "curve": 0.0990719199180603
+  },
+  "baseline_mae": {
+    "offset": 0.539733651826256,
+    "curve": 0.22872145535046748
+  },
+  "train_drives": [
+    "drive_20261211_143549",
+    "drive_20261211_150436"
+  ],
+  "val_drives": [
+    "drive_20261211_150436"
+  ],
+  "n_train": 24460,
+  "n_val": 752,
+  "epochs": 30,
+  "best_epoch": 12,
+  "created": "2026-12-11 15:32",
+  "torch": "2.15.0"
+}

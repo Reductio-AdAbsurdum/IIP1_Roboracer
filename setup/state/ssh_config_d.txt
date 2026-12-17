@@ -1,0 +1,4 @@
+total 8
+-rw-r--r-- 1 root root 27 Dec  3 14:57 01-passwort-login.conf
+-rw------- 1 root root 26 Sep  8 02:21 50-cloud-init.conf
+PasswordAuthentication yes
